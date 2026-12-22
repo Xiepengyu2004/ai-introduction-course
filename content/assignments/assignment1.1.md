@@ -106,7 +106,7 @@ Colab的使用方法请参考**实验资源**部分。
 
 2. 压缩后命名为`学号_assignment1_1.zip`
 
-3. 将压缩文件提交至[https://box.nju.edu.cn/u/d/3334549139d94e348580/](https://box.nju.edu.cn/u/d/3334549139d94e348580/)
+3. 将压缩文件提交至https://box.nju.edu.cn/u/d/d7709ed4ac1948ac9b9b/
 
 ## 提醒
 
